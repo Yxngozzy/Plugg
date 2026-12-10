@@ -25,8 +25,8 @@ juce_add_plugin(StackFX
 juce_generate_juce_header(StackFX)
 
 target_sources(StackFX PRIVATE
-    Source/PluginProcessor.cpp
-    Source/PluginEditor.cpp)
+    /PluginProcessor.cpp
+    /PluginEditor.cpp)
 
 target_compile_definitions(StackFX PUBLIC
     JUCE_WEB_BROWSER=0
